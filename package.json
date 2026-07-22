@@ -4,6 +4,8 @@
   "private": true,
   "description": "Ejemplo sencillo de un email responsive creado con MJML",
   "scripts": {
+    "start": "npm run build && serve dist",
+    "preview": "serve dist",
     "predist": "node -e \"require('fs').mkdirSync('dist', { recursive: true })\"",
     "prebuild": "npm run predist",
     "build": "mjml src/bienvenida.mjml -o dist/bienvenida.html",
@@ -11,6 +13,7 @@
     "watch": "mjml --watch src/bienvenida.mjml -o dist/bienvenida.html"
   },
   "devDependencies": {
-    "mjml": "^4.16.1"
+    "mjml": "^4.16.1",
+    "serve": "^14.2.6"
   }
 }
