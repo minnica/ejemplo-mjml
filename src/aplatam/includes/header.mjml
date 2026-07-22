@@ -1,0 +1,23 @@
+<mj-section background-color="#ffffff" css-class="tarjeta" padding="22px 28px">
+  <mj-column width="65%">
+    <mj-text
+      color="#ea580c"
+      font-size="21px"
+      font-weight="700"
+      letter-spacing="0.5px"
+    >
+      UNIVERSIDAD CONTINENTAL
+    </mj-text>
+  </mj-column>
+
+  <mj-column width="35%">
+    <mj-text
+      align="right"
+      color="#6b7280"
+      font-size="12px"
+      line-height="18px"
+    >
+      Escuela de Posgrado
+    </mj-text>
+  </mj-column>
+</mj-section>

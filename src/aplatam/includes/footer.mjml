@@ -1,0 +1,15 @@
+<mj-section background-color="#111827" padding="28px">
+  <mj-column>
+    <mj-text align="center" color="#f9fafb" font-size="14px" font-weight="700">
+      Universidad Continental
+    </mj-text>
+
+    <mj-text align="center" color="#9ca3af" font-size="12px" line-height="19px" padding-top="10px">
+      Este mensaje fue enviado a {{email}} porque solicitaste información sobre
+      nuestros programas.<br />
+      <a href="{{url_preferencias}}" style="color:#d1d5db">Preferencias</a>
+      &nbsp;·&nbsp;
+      <a href="{{url_baja}}" style="color:#d1d5db">Cancelar suscripción</a>
+    </mj-text>
+  </mj-column>
+</mj-section>

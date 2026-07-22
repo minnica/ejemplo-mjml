@@ -25,8 +25,13 @@ npm run watch
 ## Estructura
 
 - `src/bienvenida.mjml`: plantilla fuente que debes editar.
+- `src/aplatam/`: ejemplo modular de migración del sistema descrito en `APLATAM.md`.
 - `dist/bienvenida.html`: HTML final generado para enviar.
+- `dist/aplatam-maestria.html`: campaña AP LATAM compilada.
 - `package.json`: dependencia de MJML y comandos del proyecto.
+
+El análisis y las equivalencias de la migración están documentados en
+`MIGRACION-APLATAM-MJML.md`.
 
 Antes de usar el email en producción, sustituye el nombre, los textos y las URL
 de `example.com`. El envío del mensaje se realiza con un proveedor aparte, como

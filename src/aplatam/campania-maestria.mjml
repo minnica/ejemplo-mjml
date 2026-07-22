@@ -1,0 +1,97 @@
+<mjml>
+  <mj-head>
+    <mj-include path="./includes/configuracion.mjml" />
+  </mj-head>
+
+  <mj-body background-color="#f3f4f6" css-class="fondo">
+    <mj-wrapper padding="24px 12px">
+      <mj-include path="./includes/header.mjml" />
+
+      <mj-section background-color="#7c2d12" padding="44px 32px">
+        <mj-column>
+          <mj-text color="#fed7aa" font-size="14px" font-weight="700" letter-spacing="1px">
+            POSGRADOS 2026
+          </mj-text>
+
+          <mj-text
+            color="#ffffff"
+            font-size="34px"
+            font-weight="700"
+            line-height="42px"
+            padding-top="12px"
+          >
+            Potencia tu liderazgo y transforma organizaciones
+          </mj-text>
+
+          <mj-text color="#ffedd5" padding-top="16px">
+            Conoce la Maestría en Dirección de Empresas y desarrolla una visión
+            estratégica para afrontar los retos actuales.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <mj-section background-color="#ffffff" css-class="tarjeta" padding="36px 32px 18px">
+        <mj-column>
+          <mj-text mj-class="titulo" css-class="texto-claro">
+            Hola, {{nombre}}
+          </mj-text>
+
+          <mj-text css-class="texto-claro" padding-top="18px">
+            Gracias por tu interés en <strong>{{programa}}</strong>. Hemos preparado
+            una propuesta académica orientada a profesionales que buscan asumir
+            nuevos desafíos y generar impacto en sus organizaciones.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <mj-section background-color="#ffffff" css-class="tarjeta" padding="12px 32px 30px">
+        <mj-group>
+          <mj-column width="33.33%" padding="8px">
+            <mj-text align="center" color="#ea580c" font-size="24px" font-weight="700">
+              18
+            </mj-text>
+            <mj-text align="center" css-class="texto-claro" font-size="13px" padding-top="6px">
+              meses de duración
+            </mj-text>
+          </mj-column>
+
+          <mj-column width="33.33%" padding="8px">
+            <mj-text align="center" color="#ea580c" font-size="24px" font-weight="700">
+              100%
+            </mj-text>
+            <mj-text align="center" css-class="texto-claro" font-size="13px" padding-top="6px">
+              modalidad virtual
+            </mj-text>
+          </mj-column>
+
+          <mj-column width="33.33%" padding="8px">
+            <mj-text align="center" color="#ea580c" font-size="24px" font-weight="700">
+              24/7
+            </mj-text>
+            <mj-text align="center" css-class="texto-claro" font-size="13px" padding-top="6px">
+              acceso al campus
+            </mj-text>
+          </mj-column>
+        </mj-group>
+      </mj-section>
+
+      <mj-section background-color="#fff7ed" css-class="tarjeta" padding="30px 32px">
+        <mj-column>
+          <mj-text mj-class="subtitulo" css-class="texto-claro" align="center">
+            Da el siguiente paso
+          </mj-text>
+
+          <mj-text align="center" css-class="texto-claro" padding-top="12px">
+            Revisa el plan de estudios, los requisitos y las próximas fechas de inicio.
+          </mj-text>
+
+          <mj-button href="{{url_programa}}" padding-top="22px">
+            Solicitar información
+          </mj-button>
+        </mj-column>
+      </mj-section>
+
+      <mj-include path="./includes/footer.mjml" />
+    </mj-wrapper>
+  </mj-body>
+</mjml>

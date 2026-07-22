@@ -1,0 +1,68 @@
+<mj-title>Conoce nuestra Maestría en Dirección de Empresas</mj-title>
+<mj-preview>{{nombre}}, da el siguiente paso en tu carrera profesional.</mj-preview>
+
+<mj-raw>
+  <meta name="color-scheme" content="light dark" />
+  <meta name="supported-color-schemes" content="light dark" />
+</mj-raw>
+
+<mj-attributes>
+  <mj-all font-family="Arial, Helvetica, sans-serif" />
+  <mj-body background-color="#f3f4f6" width="600px" />
+  <mj-section padding="0" />
+  <mj-text
+    color="#374151"
+    font-size="16px"
+    line-height="25px"
+    padding="0"
+  />
+  <mj-button
+    background-color="#f97316"
+    border-radius="4px"
+    color="#ffffff"
+    font-size="16px"
+    font-weight="700"
+    inner-padding="14px 28px"
+  />
+
+  <mj-class
+    name="titulo"
+    color="#111827"
+    font-size="30px"
+    font-weight="700"
+    line-height="38px"
+  />
+  <mj-class
+    name="subtitulo"
+    color="#111827"
+    font-size="21px"
+    font-weight="700"
+    line-height="28px"
+  />
+</mj-attributes>
+
+<mj-style>
+  :root {
+    color-scheme: light dark;
+    supported-color-schemes: light dark;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .fondo,
+    .fondo > table,
+    .fondo td {
+      background-color: #111827 !important;
+    }
+
+    .tarjeta,
+    .tarjeta > table,
+    .tarjeta td {
+      background-color: #1f2937 !important;
+    }
+
+    .texto-claro div,
+    .texto-claro a {
+      color: #e5e7eb !important;
+    }
+  }
+</mj-style>
