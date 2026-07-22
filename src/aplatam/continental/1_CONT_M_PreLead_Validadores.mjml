@@ -1,0 +1,200 @@
+<mjml>
+  <mj-head>
+    <mj-include path="./includes/configuracion.mjml" />
+  </mj-head>
+
+  <mj-body background-color="#efefef" width="600px">
+    <mj-include path="./includes/header.mjml" />
+
+    <mj-section background-color="#ffffff" css-class="mobile-gutters" padding="48px 32px">
+      <mj-column>
+        <mj-text color="#000000" font-size="24px" line-height="32px">
+          Hola, <strong>$BF{nombre}</strong>
+        </mj-text>
+
+        <mj-spacer height="32px" />
+
+        <mj-text color="#000000" font-size="18px" line-height="26px">
+          Cursar una maestría te permite adquirir nuevas habilidades profesionales,
+          por eso nos alegra que desees cursar la <strong>$BF{Programa}.</strong>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Se conservan los colores del render de referencia para comparación visual. -->
+    <mj-section background-color="#ffffff" padding="48px 0">
+      <mj-column>
+        <mj-text color="#ffffff" font-size="22px" line-height="30px">
+          NUESTRA ESCUELA DE POSGRADOS
+        </mj-text>
+        <mj-text color="#000000" font-size="22px" line-height="30px">
+          TE DA EL RESPALDO QUE NECESITAS
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section background-color="#C778EA" css-class="mobile-gutters" padding="0 32px 48px 80px">
+      <mj-column>
+        <mj-table padding="0">
+          <tr>
+            <td width="48" valign="top">
+              <img alt="" src="https://uvirtual.ucontinental.edu.pe/files/images/icon_bullet_green.png" width="24" style="display:block;width:24px;height:auto;" />
+            </td>
+            <td style="color:#ffffff;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:18px;line-height:26px;">
+              Estamos en el <strong>top 10</strong> de las universidades más elegidas de Perú
+            </td>
+          </tr>
+          <tr><td colspan="2" height="24" style="height:24px;font-size:0;line-height:0;">&nbsp;</td></tr>
+          <tr>
+            <td width="48" valign="top">
+              <img alt="" src="https://uvirtual.ucontinental.edu.pe/files/images/icon_bullet_green.png" width="24" style="display:block;width:24px;height:auto;" />
+            </td>
+            <td style="color:#ffffff;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:18px;line-height:26px;">
+              Contamos con el <strong>licenciamiento de SUNEDU</strong> desde agosto de 2018
+            </td>
+          </tr>
+          <tr><td colspan="2" height="24" style="height:24px;font-size:0;line-height:0;">&nbsp;</td></tr>
+          <tr>
+            <td width="48" valign="top">
+              <img alt="" src="https://uvirtual.ucontinental.edu.pe/files/images/icon_bullet_green.png" width="24" style="display:block;width:24px;height:auto;" />
+            </td>
+            <td style="color:#ffffff;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:18px;line-height:26px;">
+              El 100% de nuestras facultades <strong>están acreditadas internacionalmente</strong> con la (ANECA) de España
+            </td>
+          </tr>
+          <tr><td colspan="2" height="24" style="height:24px;font-size:0;line-height:0;">&nbsp;</td></tr>
+          <tr>
+            <td width="48" valign="top">
+              <img alt="" src="https://uvirtual.ucontinental.edu.pe/files/images/icon_bullet_green.png" width="24" style="display:block;width:24px;height:auto;" />
+            </td>
+            <td style="color:#ffffff;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:18px;line-height:26px;">
+              <strong>6 exministros de Estado</strong> se han formado con nosotros
+            </td>
+          </tr>
+        </mj-table>
+      </mj-column>
+    </mj-section>
+
+    <mj-section background-color="#212322" css-class="mobile-gutters" padding="48px 32px">
+      <mj-column>
+        <mj-text color="#000000" font-size="22px" line-height="30px">
+          UN NOVEDOSO MODELO EDUCATIVO
+        </mj-text>
+        <mj-text color="#ffffff" font-size="22px" line-height="30px">
+          QUE SE ADAPTA A TI
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section background-color="#222222" css-class="mobile-gutters" padding="0 32px 0 80px">
+      <mj-column>
+        <mj-table padding="0">
+          <tr>
+            <td width="88" valign="top">
+              <img alt="" src="https://uvirtual.ucontinental.edu.pe/files/images/icon_elearning_black.png" width="64" style="display:block;width:64px;height:auto;" />
+            </td>
+            <td style="color:#ffffff;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;">
+              <strong style="font-size:18px;line-height:26px;">Formación: de vanguardia, interactiva e integral.</strong><br />
+              Desarrollamos las mejores prácticas del e-learning universitario global.
+            </td>
+          </tr>
+          <tr><td colspan="2" height="40" style="height:40px;font-size:0;line-height:0;">&nbsp;</td></tr>
+          <tr>
+            <td width="88" valign="top">
+              <img alt="" src="https://uvirtual.ucontinental.edu.pe/files/images/icon_time_black.png" width="64" style="display:block;width:64px;height:auto;" />
+            </td>
+            <td style="color:#ffffff;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;">
+              <strong style="font-size:18px;line-height:26px;">Smart time.</strong><br />
+              Aprovecha mejor tu tiempo con opciones para disponer de tus horarios a tu conveniencia.
+            </td>
+          </tr>
+          <tr><td colspan="2" height="40" style="height:40px;font-size:0;line-height:0;">&nbsp;</td></tr>
+          <tr>
+            <td width="88" valign="top">
+              <img alt="" src="https://uvirtual.ucontinental.edu.pe/files/images/icon_book_black.png" width="64" style="display:block;width:64px;height:auto;" />
+            </td>
+            <td style="color:#ffffff;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;">
+              <strong style="font-size:18px;line-height:26px;">Recursos educativos</strong><br />
+              Accede a todos los contenidos del curso, libros virtuales, foros,
+              evaluaciones y otras herramientas desde una plataforma disponible en cualquier momento.
+            </td>
+          </tr>
+          <tr><td colspan="2" height="40" style="height:40px;font-size:0;line-height:0;">&nbsp;</td></tr>
+          <tr>
+            <td width="88" valign="top">
+              <img alt="" src="https://uvirtual.ucontinental.edu.pe/files/images/icon_users_black.png" width="64" style="display:block;width:64px;height:auto;" />
+            </td>
+            <td style="color:#ffffff;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;">
+              <strong style="font-size:18px;line-height:26px;">Consejería</strong><br />
+              Recibe un acompañamiento permanente para que saques el máximo provecho al programa.
+            </td>
+          </tr>
+        </mj-table>
+      </mj-column>
+    </mj-section>
+
+    <mj-section background-color="#222222" padding="48px 32px">
+      <mj-column>
+        <mj-button
+          background-color="#C0D676"
+          color="#222222"
+          href="https://uvirtual.ucontinental.edu.pe/"
+          padding="0"
+        >
+          Conocer más
+        </mj-button>
+      </mj-column>
+    </mj-section>
+
+    <mj-section
+      background-color="#ffffff"
+      background-url="https://uvirtual.ucontinental.edu.pe/files/images/lines_green.jpg"
+      background-repeat="no-repeat"
+      background-position="left top"
+      css-class="mobile-gutters"
+      padding="48px 32px 48px 176px"
+    >
+      <mj-column>
+        <mj-text color="#222222" font-size="22px" line-height="30px">
+          RECUERDA QUE AL ESTUDIAR UNA MAESTRÍA:
+        </mj-text>
+
+        <mj-spacer height="32px" />
+
+        <mj-table padding="0">
+          <tr>
+            <td width="50" valign="middle"><img alt="" src="https://uvirtual.ucontinental.edu.pe/files/images/icon_bullet_blue.png" width="24" style="display:block;width:24px;height:auto;" /></td>
+            <td style="color:#222222;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:18px;line-height:26px;">Mejoras tu competitividad</td>
+          </tr>
+          <tr><td colspan="2" height="15" style="height:15px;font-size:0;line-height:0;">&nbsp;</td></tr>
+          <tr>
+            <td width="50" valign="middle"><img alt="" src="https://uvirtual.ucontinental.edu.pe/files/images/icon_bullet_blue.png" width="24" style="display:block;width:24px;height:auto;" /></td>
+            <td style="color:#222222;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:18px;line-height:26px;">Recibes aumentos salariales</td>
+          </tr>
+          <tr><td colspan="2" height="15" style="height:15px;font-size:0;line-height:0;">&nbsp;</td></tr>
+          <tr>
+            <td width="50" valign="middle"><img alt="" src="https://uvirtual.ucontinental.edu.pe/files/images/icon_bullet_blue.png" width="24" style="display:block;width:24px;height:auto;" /></td>
+            <td style="color:#222222;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:18px;line-height:26px;">Surgen nuevas oportunidades laborales</td>
+          </tr>
+          <tr><td colspan="2" height="15" style="height:15px;font-size:0;line-height:0;">&nbsp;</td></tr>
+          <tr>
+            <td width="50" valign="middle"><img alt="" src="https://uvirtual.ucontinental.edu.pe/files/images/icon_bullet_blue.png" width="24" style="display:block;width:24px;height:auto;" /></td>
+            <td style="color:#222222;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:18px;line-height:26px;">Amplías tu red de contactos</td>
+          </tr>
+        </mj-table>
+
+        <mj-button
+          align="left"
+          background-color="#C0D676"
+          color="#222222"
+          href="https://api.whatsapp.com/send?phone=+5117304808&amp;text=Hola,%20quiero%20informaci%C3%B3n%20acerca%20de%20los%20programas%20de%20U.%20Continental."
+          padding="32px 0 0"
+        >
+          Contáctanos
+        </mj-button>
+      </mj-column>
+    </mj-section>
+
+    <mj-include path="./includes/footer.mjml" />
+  </mj-body>
+</mjml>

@@ -26,8 +26,10 @@ npm run watch
 
 - `src/bienvenida.mjml`: plantilla fuente que debes editar.
 - `src/aplatam/`: ejemplo modular de migración del sistema descrito en `APLATAM.md`.
+- `src/aplatam/continental/`: migración MJML del correo de validadores de maestrías.
 - `dist/bienvenida.html`: HTML final generado para enviar.
 - `dist/aplatam-maestria.html`: campaña AP LATAM compilada.
+- `dist/1_CONT_M_PreLead_Validadores.html`: reproducción compilada del correo Continental.
 - `package.json`: dependencia de MJML y comandos del proyecto.
 
 El análisis y las equivalencias de la migración están documentados en

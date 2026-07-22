@@ -1,0 +1,72 @@
+<mj-section background-color="#212322" padding="28px 32px 20px">
+  <mj-column>
+    <mj-table padding="0">
+      <tr>
+        <td width="30" valign="middle">
+          <img
+            alt=""
+            src="https://uvirtual.ucontinental.edu.pe/files/images/icon_email_white.png"
+            width="20"
+            style="display:block;width:20px;height:auto;"
+          />
+        </td>
+        <td style="font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;">
+          <a href="mailto:info@uvirtual-ucontinental.pe" style="color:#ffffff;">
+            info@uvirtual-ucontinental.pe
+          </a>
+        </td>
+      </tr>
+    </mj-table>
+  </mj-column>
+</mj-section>
+
+<mj-section background-color="#212322" border-top="1px solid #C0D676" padding="20px 32px">
+  <mj-column width="50%" css-class="mobile-center">
+    <mj-table padding="0">
+      <tr>
+        <td width="28" valign="middle">
+          <img
+            alt=""
+            src="https://uvirtual.ucontinental.edu.pe/files/images/icon_phone_white.png"
+            width="18"
+            style="display:block;width:18px;height:auto;"
+          />
+        </td>
+        <td style="font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;">
+          <a href="tel:5117304998" style="color:#ffffff;">5117304998</a>
+        </td>
+      </tr>
+    </mj-table>
+  </mj-column>
+
+  <mj-column width="50%" css-class="mobile-center">
+    <mj-table align="right" padding="0">
+      <tr>
+        <td width="34" valign="middle">
+          <img
+            alt=""
+            src="https://uvirtual.ucontinental.edu.pe/files/images/icon_wa_white.png"
+            width="24"
+            style="display:block;width:24px;height:auto;"
+          />
+        </td>
+        <td style="font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:18px;line-height:26px;">
+          <a
+            href="https://api.whatsapp.com/send?phone=+5117304808&amp;text=Hola,%20quiero%20informaci%C3%B3n%20acerca%20de%20los%20programas%20de%20U.%20Continental."
+            style="color:#ffffff;font-weight:700;"
+          >
+            5117304808
+          </a>
+        </td>
+      </tr>
+    </mj-table>
+  </mj-column>
+</mj-section>
+
+<mj-section background-color="#ffffff" padding="16px 32px 28px">
+  <mj-column>
+    <mj-text align="center" color="#000000" font-size="12px" line-height="20px">
+      © 2023 Universidad Continental
+    </mj-text>
+  </mj-column>
+</mj-section>

@@ -1,0 +1,18 @@
+<mj-section background-color="#212322" padding="20px 28px">
+  <mj-column>
+    <mj-image
+      align="center"
+      alt="Universidad Continental | Escuela de Posgrado"
+      href="https://uvirtual.ucontinental.edu.pe/"
+      padding="0"
+      src="https://uvirtual.ucontinental.edu.pe/files/images/logo_ucontinental_white.png"
+      width="224px"
+    />
+  </mj-column>
+</mj-section>
+
+<mj-section background-color="#C0D676">
+  <mj-column>
+    <mj-spacer height="4px" />
+  </mj-column>
+</mj-section>

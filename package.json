@@ -5,12 +5,14 @@
   "description": "Ejemplo sencillo de un email responsive creado con MJML",
   "scripts": {
     "predist": "node -e \"require('fs').mkdirSync('dist', { recursive: true })\"",
-    "build": "npm run predist && npm run build:bienvenida && npm run build:aplatam",
+    "build": "npm run predist && npm run build:bienvenida && npm run build:aplatam && npm run build:continental-validadores",
     "build:bienvenida": "mjml src/bienvenida.mjml -o dist/bienvenida.html",
     "build:aplatam": "mjml src/aplatam/campania-maestria.mjml -o dist/aplatam-maestria.html",
+    "build:continental-validadores": "mjml src/aplatam/continental/1_CONT_M_PreLead_Validadores.mjml -o dist/1_CONT_M_PreLead_Validadores.html",
     "prewatch": "npm run predist",
     "watch": "mjml --watch src/bienvenida.mjml -o dist/bienvenida.html",
-    "watch:aplatam": "npm run predist && mjml --watch src/aplatam/campania-maestria.mjml -o dist/aplatam-maestria.html"
+    "watch:aplatam": "npm run predist && mjml --watch src/aplatam/campania-maestria.mjml -o dist/aplatam-maestria.html",
+    "watch:continental-validadores": "npm run predist && mjml --watch src/aplatam/continental/1_CONT_M_PreLead_Validadores.mjml -o dist/1_CONT_M_PreLead_Validadores.html"
   },
   "devDependencies": {
     "mjml": "^4.16.1"
