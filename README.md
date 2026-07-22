@@ -10,11 +10,24 @@ Necesitas Node.js y npm instalados.
 
 ```bash
 npm install
+npm start
+```
+
+`npm start` compila todas las plantillas y levanta un servidor local. La terminal
+mostrará la dirección de acceso, normalmente `http://localhost:3000`.
+
+Para compilar sin iniciar el servidor:
+
+```bash
 npm run build
 ```
 
-El archivo compilado se genera en `dist/bienvenida.html`. Ábrelo en un navegador
-para revisar el resultado.
+Los archivos compilados se generan en `dist/`. Si ya están generados y solo
+quieres volver a servirlos, ejecuta:
+
+```bash
+npm run preview
+```
 
 Durante la edición puedes recompilar automáticamente cada cambio:
 
