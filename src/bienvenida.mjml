@@ -1,0 +1,96 @@
+<mjml>
+  <mj-head>
+    <mj-title>¡Bienvenido a Nube!</mj-title>
+    <mj-preview>Tu cuenta está lista. Descubre todo lo que puedes hacer.</mj-preview>
+
+    <mj-attributes>
+      <mj-all font-family="Arial, sans-serif" />
+      <mj-text color="#334155" font-size="16px" line-height="24px" />
+      <mj-button
+        background-color="#4f46e5"
+        border-radius="8px"
+        color="#ffffff"
+        font-size="16px"
+        font-weight="bold"
+        inner-padding="14px 28px"
+      />
+    </mj-attributes>
+
+    <mj-style>
+      .enlace-pie a {
+        color: #64748b !important;
+      }
+    </mj-style>
+  </mj-head>
+
+  <mj-body background-color="#f1f5f9">
+    <mj-section padding="32px 16px 16px">
+      <mj-column>
+        <mj-text
+          align="center"
+          color="#4f46e5"
+          font-size="24px"
+          font-weight="bold"
+          padding="0"
+        >
+          NUBE
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-wrapper
+      background-color="#ffffff"
+      border-radius="12px"
+      css-class="tarjeta"
+      padding="0"
+    >
+      <mj-section padding="48px 32px 24px">
+        <mj-column>
+          <mj-text
+            align="center"
+            color="#0f172a"
+            font-size="30px"
+            font-weight="bold"
+            line-height="38px"
+            padding="0 0 16px"
+          >
+            ¡Hola, María! 👋
+          </mj-text>
+
+          <mj-text align="center" padding="0 0 24px">
+            Gracias por crear tu cuenta. Ya puedes organizar tus proyectos y
+            colaborar con tu equipo desde un solo lugar.
+          </mj-text>
+
+          <mj-button href="https://example.com/entrar" padding="0 0 24px">
+            Entrar a mi cuenta
+          </mj-button>
+
+          <mj-divider border-color="#e2e8f0" border-width="1px" padding="8px 0 24px" />
+
+          <mj-text align="center" color="#64748b" font-size="14px" padding="0">
+            Si no creaste esta cuenta, puedes ignorar este correo.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+
+    <mj-section padding="24px 16px 32px">
+      <mj-column>
+        <mj-text
+          align="center"
+          css-class="enlace-pie"
+          color="#64748b"
+          font-size="12px"
+          line-height="18px"
+          padding="0"
+        >
+          © 2026 Nube, Ciudad de México<br />
+          <a href="https://example.com/preferencias">Preferencias de correo</a>
+          ·
+          <a href="https://example.com/baja">Cancelar suscripción</a>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>

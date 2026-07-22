@@ -1,0 +1,16 @@
+{
+  "name": "ejemplo-email-mjml",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ejemplo sencillo de un email responsive creado con MJML",
+  "scripts": {
+    "predist": "node -e \"require('fs').mkdirSync('dist', { recursive: true })\"",
+    "prebuild": "npm run predist",
+    "build": "mjml src/bienvenida.mjml -o dist/bienvenida.html",
+    "prewatch": "npm run predist",
+    "watch": "mjml --watch src/bienvenida.mjml -o dist/bienvenida.html"
+  },
+  "devDependencies": {
+    "mjml": "^4.16.1"
+  }
+}
